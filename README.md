@@ -1,6 +1,6 @@
 # DeepSeek-OCR.swift
 
-Swift port of [DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-VL2) using [mlx-swift](https://github.com/ml-explore/mlx-swift) for Apple Silicon.
+Swift port of [DeepSeek-OCR](https://huggingface.co/deepseek-ai/DeepSeek-OCR) using [mlx-swift](https://github.com/ml-explore/mlx-swift) for Apple Silicon.
 
 ## Requirements
 
