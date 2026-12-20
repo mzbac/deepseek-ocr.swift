@@ -81,4 +81,4 @@ DeepSeekOCRCLI -h
 
 ## License
 
-MIT License
+Original code and documentation by Anchen Li are licensed under [MITNC-1.0](LICENSE). Example images and model weights are excluded. Third-party materials retain their respective terms.
